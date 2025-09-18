@@ -1,0 +1,152 @@
+2025-09-12 10:41:22 - INFO - 日志系统已初始化，日志文件: ./logs\login_test_20250912_104122.log
+2025-09-12 10:41:22 - INFO - 修复版本的登录模块已初始化完成
+2025-09-12 10:41:22 - INFO - 请先完善配置（特别是驱动路径和登录URL），然后点击'自动登录'或'手动登录'按钮开始测试
+2025-09-12 10:41:22 - INFO - 注意：此测试程序会模拟主界面环境，测试登录模块的所有功能
+2025-09-12 10:54:35 - INFO - 配置已保存到 config.json
+2025-09-12 10:54:35 - INFO - 开始自动登录流程
+2025-09-12 10:54:40 - INFO - 创建临时浏览器配置目录: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_9exp6mte
+2025-09-12 10:54:40 - INFO - 准备启动Edge浏览器，驱动路径: C:/Users/Administrator/Desktop/测试文件/EdgeDriver/msedgedriver.exe
+2025-09-12 10:54:46 - INFO - 浏览器初始化完成，远程调试地址: http://localhost:9222
+2025-09-12 10:54:46 - INFO - 正在访问登录页面: 
+2025-09-12 10:54:46 - INFO - 登录失败: Message: invalid argument
+  (Session info: MicrosoftEdge=140.0.3485.54)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7cf42e7f5+22117]
+	(No symbol) [0x0x7ff7cf37ee70]
+	(No symbol) [0x0x7ff7cf14cdb0]
+	(No symbol) [0x0x7ff7cf13d6f2]
+	(No symbol) [0x0x7ff7cf13c0fb]
+	(No symbol) [0x0x7ff7cf13c64c]
+	(No symbol) [0x0x7ff7cf1504ea]
+	(No symbol) [0x0x7ff7cf1d7bbe]
+	(No symbol) [0x0x7ff7cf1ba7ea]
+	(No symbol) [0x0x7ff7cf18f68d]
+	(No symbol) [0x0x7ff7cf1d762f]
+	(No symbol) [0x0x7ff7cf1ba553]
+	(No symbol) [0x0x7ff7cf18eb86]
+	(No symbol) [0x0x7ff7cf18de11]
+	(No symbol) [0x0x7ff7cf18e9b3]
+	(No symbol) [0x0x7ff7cf28907d]
+	(No symbol) [0x0x7ff7cf295fe8]
+	GetHandleVerifier [0x0x7ff7cf50f2e7+942423]
+	GetHandleVerifier [0x0x7ff7cf518291+979201]
+	(No symbol) [0x0x7ff7cf38c421]
+	(No symbol) [0x0x7ff7cf384dd4]
+	(No symbol) [0x0x7ff7cf384f23]
+	(No symbol) [0x0x7ff7cf377086]
+	BaseThreadInitThunk [0x0x7ffc694a7374+20]
+	RtlUserThreadStart [0x0x7ffc69fbcc91+33]
+
+2025-09-12 10:54:50 - INFO - 浏览器已关闭
+2025-09-12 10:54:50 - INFO - 临时文件已清理: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_9exp6mte
+2025-09-12 10:55:16 - INFO - 配置已保存到 config.json
+2025-09-12 10:55:16 - INFO - 开始手动登录流程（超时时间: 3分钟）
+2025-09-12 10:55:22 - INFO - 创建临时浏览器配置目录: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_g8i74h_f
+2025-09-12 10:55:22 - INFO - 准备启动Edge浏览器，驱动路径: C:/Users/Administrator/Desktop/测试文件/EdgeDriver/msedgedriver.exe
+2025-09-12 10:55:27 - INFO - 浏览器初始化完成，远程调试地址: http://localhost:9222
+2025-09-12 10:55:27 - INFO - 正在访问登录页面: 
+2025-09-12 10:55:28 - INFO - 登录失败: Message: invalid argument
+  (Session info: MicrosoftEdge=140.0.3485.54)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7cf42e7f5+22117]
+	(No symbol) [0x0x7ff7cf37ee70]
+	(No symbol) [0x0x7ff7cf14cdb0]
+	(No symbol) [0x0x7ff7cf13d6f2]
+	(No symbol) [0x0x7ff7cf13c0fb]
+	(No symbol) [0x0x7ff7cf13c64c]
+	(No symbol) [0x0x7ff7cf1504ea]
+	(No symbol) [0x0x7ff7cf1d7bbe]
+	(No symbol) [0x0x7ff7cf1ba7ea]
+	(No symbol) [0x0x7ff7cf18f68d]
+	(No symbol) [0x0x7ff7cf1d762f]
+	(No symbol) [0x0x7ff7cf1ba553]
+	(No symbol) [0x0x7ff7cf18eb86]
+	(No symbol) [0x0x7ff7cf18de11]
+	(No symbol) [0x0x7ff7cf18e9b3]
+	(No symbol) [0x0x7ff7cf28907d]
+	(No symbol) [0x0x7ff7cf295fe8]
+	GetHandleVerifier [0x0x7ff7cf50f2e7+942423]
+	GetHandleVerifier [0x0x7ff7cf518291+979201]
+	(No symbol) [0x0x7ff7cf38c421]
+	(No symbol) [0x0x7ff7cf384dd4]
+	(No symbol) [0x0x7ff7cf384f23]
+	(No symbol) [0x0x7ff7cf377086]
+	BaseThreadInitThunk [0x0x7ffc694a7374+20]
+	RtlUserThreadStart [0x0x7ffc69fbcc91+33]
+
+2025-09-12 10:55:30 - INFO - 浏览器已关闭
+2025-09-12 10:55:31 - INFO - 临时文件已清理: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_g8i74h_f
+2025-09-12 10:55:33 - INFO - 配置已保存到 config.json
+2025-09-12 10:55:33 - INFO - 开始手动登录流程（超时时间: 3分钟）
+2025-09-12 10:55:39 - INFO - 创建临时浏览器配置目录: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_dmdj9q1s
+2025-09-12 10:55:39 - INFO - 准备启动Edge浏览器，驱动路径: C:/Users/Administrator/Desktop/测试文件/EdgeDriver/msedgedriver.exe
+2025-09-12 10:55:41 - INFO - 浏览器初始化完成，远程调试地址: http://localhost:9222
+2025-09-12 10:55:41 - INFO - 正在访问登录页面: 
+2025-09-12 10:55:41 - INFO - 登录失败: Message: invalid argument
+  (Session info: MicrosoftEdge=140.0.3485.54)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7cf42e7f5+22117]
+	(No symbol) [0x0x7ff7cf37ee70]
+	(No symbol) [0x0x7ff7cf14cdb0]
+	(No symbol) [0x0x7ff7cf13d6f2]
+	(No symbol) [0x0x7ff7cf13c0fb]
+	(No symbol) [0x0x7ff7cf13c64c]
+	(No symbol) [0x0x7ff7cf1504ea]
+	(No symbol) [0x0x7ff7cf1d7bbe]
+	(No symbol) [0x0x7ff7cf1ba7ea]
+	(No symbol) [0x0x7ff7cf18f68d]
+	(No symbol) [0x0x7ff7cf1d762f]
+	(No symbol) [0x0x7ff7cf1ba553]
+	(No symbol) [0x0x7ff7cf18eb86]
+	(No symbol) [0x0x7ff7cf18de11]
+	(No symbol) [0x0x7ff7cf18e9b3]
+	(No symbol) [0x0x7ff7cf28907d]
+	(No symbol) [0x0x7ff7cf295fe8]
+	GetHandleVerifier [0x0x7ff7cf50f2e7+942423]
+	GetHandleVerifier [0x0x7ff7cf518291+979201]
+	(No symbol) [0x0x7ff7cf38c421]
+	(No symbol) [0x0x7ff7cf384dd4]
+	(No symbol) [0x0x7ff7cf384f23]
+	(No symbol) [0x0x7ff7cf377086]
+	BaseThreadInitThunk [0x0x7ffc694a7374+20]
+	RtlUserThreadStart [0x0x7ffc69fbcc91+33]
+
+2025-09-12 10:55:43 - INFO - 浏览器已关闭
+2025-09-12 10:55:43 - INFO - 临时文件已清理: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_dmdj9q1s
+2025-09-12 10:56:02 - INFO - 配置已保存到 config.json
+2025-09-12 10:56:02 - INFO - 开始自动登录流程
+2025-09-12 10:56:08 - INFO - 创建临时浏览器配置目录: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_sjcaxtwe
+2025-09-12 10:56:08 - INFO - 准备启动Edge浏览器，驱动路径: C:/Users/Administrator/Desktop/测试文件/EdgeDriver/msedgedriver.exe
+2025-09-12 10:56:11 - INFO - 浏览器初始化完成，远程调试地址: http://localhost:9222
+2025-09-12 10:56:11 - INFO - 正在访问登录页面: 
+2025-09-12 10:56:11 - INFO - 登录失败: Message: invalid argument
+  (Session info: MicrosoftEdge=140.0.3485.54)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7cf42e7f5+22117]
+	(No symbol) [0x0x7ff7cf37ee70]
+	(No symbol) [0x0x7ff7cf14cdb0]
+	(No symbol) [0x0x7ff7cf13d6f2]
+	(No symbol) [0x0x7ff7cf13c0fb]
+	(No symbol) [0x0x7ff7cf13c64c]
+	(No symbol) [0x0x7ff7cf1504ea]
+	(No symbol) [0x0x7ff7cf1d7bbe]
+	(No symbol) [0x0x7ff7cf1ba7ea]
+	(No symbol) [0x0x7ff7cf18f68d]
+	(No symbol) [0x0x7ff7cf1d762f]
+	(No symbol) [0x0x7ff7cf1ba553]
+	(No symbol) [0x0x7ff7cf18eb86]
+	(No symbol) [0x0x7ff7cf18de11]
+	(No symbol) [0x0x7ff7cf18e9b3]
+	(No symbol) [0x0x7ff7cf28907d]
+	(No symbol) [0x0x7ff7cf295fe8]
+	GetHandleVerifier [0x0x7ff7cf50f2e7+942423]
+	GetHandleVerifier [0x0x7ff7cf518291+979201]
+	(No symbol) [0x0x7ff7cf38c421]
+	(No symbol) [0x0x7ff7cf384dd4]
+	(No symbol) [0x0x7ff7cf384f23]
+	(No symbol) [0x0x7ff7cf377086]
+	BaseThreadInitThunk [0x0x7ffc694a7374+20]
+	RtlUserThreadStart [0x0x7ffc69fbcc91+33]
+
+2025-09-12 10:56:13 - INFO - 浏览器已关闭
+2025-09-12 10:56:13 - INFO - 临时文件已清理: C:\Users\ADMINI~1\AppData\Local\Temp\edge_profile_sjcaxtwe

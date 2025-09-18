@@ -1,0 +1,524 @@
+[2025-09-15 09:51:56] 正在停止上传任务...
+[2025-09-15 09:51:56] 上传任务已停止
+[2025-09-15 10:17:16] 正在停止上传任务...
+[2025-09-15 10:17:16] 上传任务已停止
+[2025-09-15 10:31:05] 正在停止上传任务...
+[2025-09-15 10:31:05] 上传任务已停止
+[2025-09-15 10:51:32] 正在初始化Playwright上传器...
+[2025-09-15 10:51:32] 使用提供的分组信息，共5个分组
+[2025-09-15 10:51:32] 正在初始化浏览器...
+[2025-09-15 10:51:32] 正在初始化Playwright浏览器...
+[2025-09-15 10:51:37] 浏览器初始化失败: 'Page' object has no attribute 'set_user_agent'
+[2025-09-15 10:51:37] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 10:51:37] 浏览器初始化失败，上传任务终止
+[2025-09-15 10:51:37] 正在关闭浏览器和释放资源...
+[2025-09-15 10:51:37] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 10:51:37] 上传任务已完成
+[2025-09-15 11:05:20] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 11:05:27] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 11:24:57] 正在停止上传任务...
+[2025-09-15 11:24:57] 上传任务已停止
+[2025-09-15 11:26:43] 正在初始化Playwright上传器...
+[2025-09-15 11:26:43] 使用提供的分组信息，共5个分组
+[2025-09-15 11:26:43] 正在初始化浏览器...
+[2025-09-15 11:26:43] 正在初始化Playwright浏览器...
+[2025-09-15 11:26:49] 浏览器初始化成功
+[2025-09-15 11:26:49] 检查登录状态...
+[2025-09-15 11:26:49] 检查登录状态...
+[2025-09-15 11:26:49] 未登录，需要登录
+[2025-09-15 11:26:49] 自动检测登录页面失败: 'login_username'
+[2025-09-15 11:26:49] 进入手动登录模式，请在浏览器中完成登录...
+[2025-09-15 11:26:49] 登录过程中发生错误: 'manual_login_timeout'
+[2025-09-15 11:26:49] 登录失败，上传任务终止
+[2025-09-15 11:26:49] 正在关闭浏览器和释放资源...
+[2025-09-15 11:26:49] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 11:26:49] 上传任务已完成
+[2025-09-15 11:39:30] 正在停止上传任务...
+[2025-09-15 11:39:30] 上传任务已停止
+[2025-09-15 12:47:49] 正在停止上传任务...
+[2025-09-15 12:47:49] 上传任务已停止
+[2025-09-15 14:07:43] 正在停止上传任务...
+[2025-09-15 14:07:43] 上传任务已停止
+[2025-09-15 14:08:56] 正在初始化Playwright上传器...
+[2025-09-15 14:08:56] 使用提供的分组信息，共5个分组
+[2025-09-15 14:08:56] 正在初始化浏览器...
+[2025-09-15 14:08:56] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 14:08:56] 使用用户数据目录启动浏览器...
+[2025-09-15 14:08:56] 使用用户数据目录初始化浏览器失败: name 'async_playwright' is not defined
+[2025-09-15 14:08:56] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 14:08:56] 浏览器初始化失败，上传任务终止
+[2025-09-15 14:08:56] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 14:08:56] 上传任务已完成
+[2025-09-15 14:10:07] 正在停止上传任务...
+[2025-09-15 14:10:07] 上传任务已停止
+[2025-09-15 14:21:47] 正在初始化Playwright上传器...
+[2025-09-15 14:21:47] 使用提供的分组信息，共5个分组
+[2025-09-15 14:21:47] 正在初始化浏览器...
+[2025-09-15 14:21:47] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 14:21:47] 使用用户数据目录启动浏览器...
+[2025-09-15 14:21:48] 使用用户数据目录初始化浏览器失败: BrowserType.launch: Pass user_data_dir parameter to 'browser_type.launch_persistent_context(user_data_dir, **kwargs)' instead of specifying '--user-data-dir' argument
+[2025-09-15 14:21:48] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 14:21:48] 浏览器初始化失败，上传任务终止
+[2025-09-15 14:21:48] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 14:21:48] 上传任务已完成
+[2025-09-15 14:30:32] 正在停止上传任务...
+[2025-09-15 14:30:32] 上传任务已停止
+[2025-09-15 15:13:50] 正在初始化Playwright上传器...
+[2025-09-15 15:13:50] 使用提供的分组信息，共5个分组
+[2025-09-15 15:13:50] 正在初始化浏览器...
+[2025-09-15 15:13:50] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 15:13:50] 使用用户数据目录启动浏览器...
+[2025-09-15 15:13:52] 使用用户数据目录初始化浏览器失败: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\ADMINI~1\AppData\Local\Temp\edge_user_data_79lca56v --remote-debugging-pipe about:blank
+<launched> pid=3324
+Call log:
+  - <launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\ADMINI~1\AppData\Local\Temp\edge_user_data_79lca56v --remote-debugging-pipe about:blank
+  - <launched> pid=3324
+  - [pid=3324] <gracefully close start>
+  - [pid=3324] <kill>
+  - [pid=3324] <will force kill>
+  - [pid=3324] taskkill stderr: ����: û���ҵ����� "3324"��
+  - [pid=3324] <process did exit: exitCode=21, signal=null>
+  - [pid=3324] starting temporary directories cleanup
+  - [pid=3324] finished temporary directories cleanup
+  - [pid=3324] <gracefully close end>
+
+[2025-09-15 15:13:53] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 15:13:53] 浏览器初始化失败，上传任务终止
+[2025-09-15 15:13:53] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 15:13:53] 上传任务已完成
+[2025-09-15 15:13:59] 正在初始化Playwright上传器...
+[2025-09-15 15:13:59] 使用提供的分组信息，共5个分组
+[2025-09-15 15:13:59] 正在初始化浏览器...
+[2025-09-15 15:13:59] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 15:13:59] 使用用户数据目录启动浏览器...
+[2025-09-15 15:14:01] 使用用户数据目录初始化浏览器失败: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\ADMINI~1\AppData\Local\Temp\edge_user_data_79lca56v --remote-debugging-pipe about:blank
+<launched> pid=10780
+Call log:
+  - <launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\ADMINI~1\AppData\Local\Temp\edge_user_data_79lca56v --remote-debugging-pipe about:blank
+  - <launched> pid=10780
+  - [pid=10780] <gracefully close start>
+  - [pid=10780] <kill>
+  - [pid=10780] <will force kill>
+  - [pid=10780] taskkill stderr: ����: û���ҵ����� "10780"��
+  - [pid=10780] <process did exit: exitCode=21, signal=null>
+  - [pid=10780] starting temporary directories cleanup
+  - [pid=10780] finished temporary directories cleanup
+  - [pid=10780] <gracefully close end>
+
+[2025-09-15 15:14:01] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 15:14:01] 浏览器初始化失败，上传任务终止
+[2025-09-15 15:14:01] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 15:14:01] 上传任务已完成
+[2025-09-15 15:15:53] 正在初始化Playwright上传器...
+[2025-09-15 15:15:53] 使用提供的分组信息，共5个分组
+[2025-09-15 15:15:53] 正在初始化浏览器...
+[2025-09-15 15:15:53] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 15:15:53] 使用用户数据目录启动浏览器...
+[2025-09-15 15:16:09] 使用用户数据目录初始化浏览器成功
+[2025-09-15 15:16:09] 检查登录状态...
+[2025-09-15 15:16:12] 用户数据目录中的浏览器未登录，需要登录
+[2025-09-15 15:16:12] 检查登录状态...
+[2025-09-15 15:16:12] 未登录，需要登录
+[2025-09-15 15:16:12] 自动检测登录页面失败: 'login_username'
+[2025-09-15 15:16:12] 进入手动登录模式，请在浏览器中完成登录...
+[2025-09-15 15:16:12] 登录过程中发生错误: 'manual_login_timeout'
+[2025-09-15 15:16:12] 登录失败，上传任务终止
+[2025-09-15 15:16:12] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 15:16:12] 上传任务已完成
+[2025-09-15 15:54:36] 正在初始化Playwright上传器...
+[2025-09-15 15:54:36] 使用提供的分组信息，共5个分组
+[2025-09-15 15:54:36] 正在初始化浏览器...
+[2025-09-15 15:54:36] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 15:54:36] 使用用户数据目录启动浏览器...
+[2025-09-15 15:54:38] 使用用户数据目录初始化浏览器失败: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\ADMINI~1\AppData\Local\Temp\edge_user_data_j0ejwokf --remote-debugging-pipe about:blank
+<launched> pid=8728
+Call log:
+  - <launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\ADMINI~1\AppData\Local\Temp\edge_user_data_j0ejwokf --remote-debugging-pipe about:blank
+  - <launched> pid=8728
+  - [pid=8728] <gracefully close start>
+  - [pid=8728] <kill>
+  - [pid=8728] <will force kill>
+  - [pid=8728] taskkill stderr: ����: û���ҵ����� "8728"��
+  - [pid=8728] <process did exit: exitCode=21, signal=null>
+  - [pid=8728] starting temporary directories cleanup
+  - [pid=8728] finished temporary directories cleanup
+  - [pid=8728] <gracefully close end>
+
+[2025-09-15 15:54:38] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 15:54:38] 浏览器初始化失败，上传任务终止
+[2025-09-15 15:54:38] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 15:54:38] 上传任务已完成
+[2025-09-15 16:03:56] 正在初始化Playwright上传器...
+[2025-09-15 16:03:56] 使用提供的分组信息，共5个分组
+[2025-09-15 16:03:56] 正在初始化浏览器...
+[2025-09-15 16:03:56] 检测到已存在的登录凭据，将使用这些凭据启动浏览器...
+[2025-09-15 16:03:56] 使用用户数据目录启动浏览器...
+[2025-09-15 16:04:07] 正在停止上传任务...
+[2025-09-15 16:04:07] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 16:04:07] 上传任务已停止
+[2025-09-15 16:45:40] 正在停止上传任务...
+[2025-09-15 16:45:40] 上传任务已停止
+[2025-09-15 16:49:18] 正在初始化Playwright上传器...
+[2025-09-15 16:49:18] 上传过程中发生错误: 'PlaywrightProductUploader' object has no attribute 'main_window'
+[2025-09-15 16:50:09] 上传任务已在运行中，无法重复启动
+[2025-09-15 16:50:48] 正在停止上传任务...
+[2025-09-15 16:50:48] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 16:50:48] 上传任务已停止
+[2025-09-15 16:53:20] 正在停止上传任务...
+[2025-09-15 16:53:20] 上传任务已停止
+[2025-09-15 16:57:30] 正在初始化Playwright上传器...
+[2025-09-15 16:57:30] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 16:57:30] 使用提供的分组信息，共5个分组
+[2025-09-15 16:57:30] 检测到保存的登录凭据: True
+[2025-09-15 16:57:30] 正在初始化浏览器...
+[2025-09-15 16:57:30] 检测到保存的登录凭据，尝试复用登录状态
+[2025-09-15 16:57:30] 上传过程中发生错误: name 'init_browser_with_user_data_dir' is not defined
+[2025-09-15 16:57:30] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 16:57:30] 上传任务已完成
+[2025-09-15 16:57:36] 正在初始化Playwright上传器...
+[2025-09-15 16:57:36] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 16:57:36] 使用提供的分组信息，共5个分组
+[2025-09-15 16:57:36] 检测到保存的登录凭据: True
+[2025-09-15 16:57:36] 正在初始化浏览器...
+[2025-09-15 16:57:36] 检测到保存的登录凭据，尝试复用登录状态
+[2025-09-15 16:57:36] 上传过程中发生错误: name 'init_browser_with_user_data_dir' is not defined
+[2025-09-15 16:57:36] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 16:57:36] 上传任务已完成
+[2025-09-15 17:00:21] 正在初始化Playwright上传器...
+[2025-09-15 17:00:21] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:00:21] 使用提供的分组信息，共5个分组
+[2025-09-15 17:00:21] 检测到保存的登录凭据: True
+[2025-09-15 17:00:21] 正在初始化浏览器...
+[2025-09-15 17:00:21] 检测到保存的登录凭据，尝试复用登录状态
+[2025-09-15 17:00:21] 上传过程中发生错误: name 'init_browser_with_user_data_dir' is not defined
+[2025-09-15 17:00:21] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:00:21] 上传任务已完成
+[2025-09-15 17:02:59] 正在初始化Playwright上传器...
+[2025-09-15 17:02:59] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:02:59] 使用提供的分组信息，共5个分组
+[2025-09-15 17:02:59] 检测到保存的登录凭据: True
+[2025-09-15 17:02:59] 正在初始化浏览器...
+[2025-09-15 17:02:59] 检测到保存的登录凭据，尝试复用登录状态
+[2025-09-15 17:03:01] 使用用户数据目录: C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170208_321paa\login_20250915_170224_z4gi
+[2025-09-15 17:03:02] 使用保存的登录状态初始化浏览器失败: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170208_321paa\login_20250915_170224_z4gi --remote-debugging-pipe about:blank
+<launched> pid=15780
+Call log:
+  - <launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170208_321paa\login_20250915_170224_z4gi --remote-debugging-pipe about:blank
+  - <launched> pid=15780
+  - [pid=15780] <gracefully close start>
+  - [pid=15780] <kill>
+  - [pid=15780] <will force kill>
+  - [pid=15780] taskkill stderr: ����: û���ҵ����� "15780"��
+  - [pid=15780] <process did exit: exitCode=21, signal=null>
+  - [pid=15780] starting temporary directories cleanup
+  - [pid=15780] finished temporary directories cleanup
+  - [pid=15780] <gracefully close end>
+
+[2025-09-15 17:03:03] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 17:03:03] 浏览器初始化失败，上传任务终止
+[2025-09-15 17:03:03] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:03:03] 上传任务已完成
+[2025-09-15 17:05:17] 正在初始化Playwright上传器...
+[2025-09-15 17:05:17] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:05:17] 使用提供的分组信息，共5个分组
+[2025-09-15 17:05:17] 检测到保存的登录凭据: True
+[2025-09-15 17:05:17] 正在初始化浏览器...
+[2025-09-15 17:05:17] 检测到保存的登录凭据，尝试复用登录状态
+[2025-09-15 17:05:19] 使用用户数据目录: C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170448_zlo3os\login_20250915_170451_9lgt
+[2025-09-15 17:05:19] 使用保存的登录状态初始化浏览器失败: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170448_zlo3os\login_20250915_170451_9lgt --remote-debugging-pipe about:blank
+<launched> pid=15492
+Call log:
+  - <launching> C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1187\chrome-win\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --no-sandbox --start-maximized --disable-extensions --disable-features=IsolateOrigins,site-per-process --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170448_zlo3os\login_20250915_170451_9lgt --remote-debugging-pipe about:blank
+  - <launched> pid=15492
+  - [pid=15492] <gracefully close start>
+  - [pid=15492] <kill>
+  - [pid=15492] <will force kill>
+  - [pid=15492] taskkill stderr: ����: û���ҵ����� "15492"��
+  - [pid=15492] <process did exit: exitCode=21, signal=null>
+  - [pid=15492] starting temporary directories cleanup
+  - [pid=15492] finished temporary directories cleanup
+  - [pid=15492] <gracefully close end>
+
+[2025-09-15 17:05:20] ✅ 已关闭浏览器和Playwright资源
+[2025-09-15 17:05:20] 浏览器初始化失败，上传任务终止
+[2025-09-15 17:05:20] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:05:20] 上传任务已完成
+[2025-09-15 17:10:08] 正在初始化Playwright上传器...
+[2025-09-15 17:10:08] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:10:08] 使用提供的分组信息，共5个分组
+[2025-09-15 17:10:08] 检测到保存的登录凭据: True
+[2025-09-15 17:10:08] 正在初始化浏览器...
+[2025-09-15 17:10:08] 检测到保存的登录凭据: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:10:08] 尝试复用登录状态
+[2025-09-15 17:10:08] 开始调用修改后的浏览器初始化方法...
+[2025-09-15 17:10:08] 开始初始化Playwright...
+[2025-09-15 17:10:10] Playwright初始化成功
+[2025-09-15 17:10:10] 浏览器配置: headless=False
+[2025-09-15 17:10:10] 优先使用Cookie方式复用登录状态
+[2025-09-15 17:10:10] 正在启动浏览器...
+[2025-09-15 17:10:10] 浏览器启动成功，正在创建新页面...
+[2025-09-15 17:10:11] 页面创建成功，准备应用Cookie...
+[2025-09-15 17:10:11] 正在访问后台地址: https://oz.wayrine.cn/Index/index.html
+[2025-09-15 17:10:12] 页面加载完成，开始应用Cookie...
+[2025-09-15 17:10:12] 成功应用4个Cookie
+[2025-09-15 17:10:12] 重新加载页面使Cookie生效...
+[2025-09-15 17:10:13] 设置用户代理: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+[2025-09-15 17:10:13] 设置禁用自动化控制检测脚本...
+[2025-09-15 17:10:13] 等待页面加载完成...
+[2025-09-15 17:10:16] 使用保存的登录状态初始化浏览器成功
+[2025-09-15 17:10:16] 检查登录状态...
+[2025-09-15 17:10:19] 当前页面URL: https://oz.wayrine.cn/Login/index.html
+[2025-09-15 17:10:19] 使用用户数据目录: C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_170859_cq0oo3\login_20250915_170902_5pe4
+[2025-09-15 17:10:19] 从ModuleManager获取的登录状态: True
+[2025-09-15 17:10:19] 正在使用以下选择器检测登录状态: ["//*[contains(text(),'欢迎回来') or @id='user_info']", "//*[contains(text(),'店铺管理')]", "//*[contains(text(),'订单管理')]", "//*[contains(text(),'账户余额')]", "//*[contains(@class, 'user-avatar')]", "//*[contains(@id, 'main-menu')]"]
+[2025-09-15 17:10:19] ModuleManager标记为已登录，优先使用此状态
+[2025-09-15 17:10:19] 成功使用已登录的浏览器资源，无需重新登录
+[2025-09-15 17:10:19] 开始执行批量上传任务...
+[2025-09-15 17:10:19] ================================================================================
+[2025-09-15 17:10:19] 开始执行批量上传任务
+[2025-09-15 17:10:19] ================================================================================
+[2025-09-15 17:10:19] 检查登录状态...
+[2025-09-15 17:10:19] 检测到外部传入的登录状态，优先使用此状态
+[2025-09-15 17:10:19] 
+============================================================
+[2025-09-15 17:10:19] 📌 开始处理执照组: 亚卓
+[2025-09-15 17:10:19] 📁 该组包含 1 个文件
+[2025-09-15 17:10:19] ============================================================
+[2025-09-15 17:10:19] ❌ 上传任务整体出错: 'ProductUploaderPlaywright' object has no attribute 'products_per_shop_per_hour'
+[2025-09-15 17:10:19] 上传完成，刷新页面...
+[2025-09-15 17:10:19] 🔄 准备刷新网页，确保页面状态正常...
+[2025-09-15 17:10:22] ✅ 网页刷新成功
+[2025-09-15 17:10:22] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:10:22] 上传任务已完成
+[2025-09-15 17:14:20] 正在初始化Playwright上传器...
+[2025-09-15 17:14:20] 从ModuleManager获取共享资源: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:14:20] 使用提供的分组信息，共5个分组
+[2025-09-15 17:14:20] 检测到保存的登录凭据: True
+[2025-09-15 17:14:20] 正在初始化浏览器...
+[2025-09-15 17:14:20] 检测到保存的登录凭据: cookies=True, user_data_dir=True, login_state=True
+[2025-09-15 17:14:20] 尝试复用登录状态
+[2025-09-15 17:14:20] 开始调用修改后的浏览器初始化方法...
+[2025-09-15 17:14:20] 开始初始化Playwright...
+[2025-09-15 17:14:21] Playwright初始化成功
+[2025-09-15 17:14:21] 浏览器配置: headless=False
+[2025-09-15 17:14:21] 优先使用Cookie方式复用登录状态
+[2025-09-15 17:14:21] 正在启动浏览器...
+[2025-09-15 17:14:22] 浏览器启动成功，正在创建新页面...
+[2025-09-15 17:14:22] 页面创建成功，准备应用Cookie...
+[2025-09-15 17:14:22] 正在访问后台地址: https://oz.wayrine.cn/Index/index.html
+[2025-09-15 17:14:23] 页面加载完成，开始应用Cookie...
+[2025-09-15 17:14:23] 成功应用4个Cookie
+[2025-09-15 17:14:23] 重新加载页面使Cookie生效...
+[2025-09-15 17:14:24] 设置用户代理: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+[2025-09-15 17:14:24] 设置禁用自动化控制检测脚本...
+[2025-09-15 17:14:24] 等待页面加载完成...
+[2025-09-15 17:14:27] 使用保存的登录状态初始化浏览器成功
+[2025-09-15 17:14:27] 检查登录状态...
+[2025-09-15 17:14:30] 当前页面URL: https://oz.wayrine.cn/Login/index.html
+[2025-09-15 17:14:30] 使用用户数据目录: C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_171343_6o7kao\login_20250915_171357_53qf
+[2025-09-15 17:14:30] 从ModuleManager获取的登录状态: True
+[2025-09-15 17:14:30] 正在使用以下选择器检测登录状态: ["//*[contains(text(),'欢迎回来') or @id='user_info']", "//*[contains(text(),'店铺管理')]", "//*[contains(text(),'订单管理')]", "//*[contains(text(),'账户余额')]", "//*[contains(@class, 'user-avatar')]", "//*[contains(@id, 'main-menu')]"]
+[2025-09-15 17:14:30] ModuleManager标记为已登录，优先使用此状态
+[2025-09-15 17:14:30] 成功使用已登录的浏览器资源，无需重新登录
+[2025-09-15 17:14:30] 开始执行批量上传任务...
+[2025-09-15 17:14:30] ================================================================================
+[2025-09-15 17:14:30] 开始执行批量上传任务
+[2025-09-15 17:14:30] ================================================================================
+[2025-09-15 17:14:30] 检查登录状态...
+[2025-09-15 17:14:30] 检测到外部传入的登录状态，优先使用此状态
+[2025-09-15 17:14:30] 
+============================================================
+[2025-09-15 17:14:30] 📌 开始处理执照组: 亚卓
+[2025-09-15 17:14:30] 📁 该组包含 1 个文件
+[2025-09-15 17:14:30] ============================================================
+[2025-09-15 17:14:30] 
+📄 处理文件 1/1: 亚卓.txt（计划上传8个）
+[2025-09-15 17:14:30] 从文件 亚卓.txt 读取到 1296 个SKU
+[2025-09-15 17:14:30] 🔍 待上传SKU列表: ['2115223593,108', '2115256376,80', '2160714102,107', '2162595622,88', '2162595631,54', '2162595929,91', '2162836714,127', '2162836949,84']
+[2025-09-15 17:14:32] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 1)
+[2025-09-15 17:14:35] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 2)
+[2025-09-15 17:14:39] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 3)
+[2025-09-15 17:14:39] 所有尝试均失败，无法点击元素: //*[@id="menuItem42"]
+[2025-09-15 17:14:39] ❌ 上传过程出错: 无法点击第一个上传按钮
+[2025-09-15 17:14:39] 
+============================================================
+[2025-09-15 17:14:39] 📌 开始处理执照组: 平头
+[2025-09-15 17:14:39] 📁 该组包含 1 个文件
+[2025-09-15 17:14:39] ============================================================
+[2025-09-15 17:14:39] 
+📄 处理文件 1/1: 平头.txt（计划上传8个）
+[2025-09-15 17:14:39] 从文件 平头.txt 读取到 894 个SKU
+[2025-09-15 17:14:39] 🔍 待上传SKU列表: ['2385072913,267', '2391881661,84', '2391882107,180', '2391885859,134', '2391891967,143', '2397263148,345', '2404373712,137', '2404390842,184']
+[2025-09-15 17:14:41] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 1)
+[2025-09-15 17:14:44] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 2)
+[2025-09-15 17:14:47] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 3)
+[2025-09-15 17:14:47] 所有尝试均失败，无法点击元素: //*[@id="menuItem42"]
+[2025-09-15 17:14:47] ❌ 上传过程出错: 无法点击第一个上传按钮
+[2025-09-15 17:14:47] 
+============================================================
+[2025-09-15 17:14:47] 📌 开始处理执照组: 循邦
+[2025-09-15 17:14:47] 📁 该组包含 1 个文件
+[2025-09-15 17:14:47] ============================================================
+[2025-09-15 17:14:47] 
+📄 处理文件 1/1: 循邦.txt（计划上传8个）
+[2025-09-15 17:14:47] 从文件 循邦.txt 读取到 1009 个SKU
+[2025-09-15 17:14:47] 🔍 待上传SKU列表: ['1694544644,43', '1694544665,45', '1694544683,40', '1694544818,40', '1694553282,143', '1705730338,515', '1708291945,87', '1714703849,53']
+[2025-09-15 17:14:49] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 1)
+[2025-09-15 17:14:52] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 2)
+[2025-09-15 17:14:55] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 3)
+[2025-09-15 17:14:55] 所有尝试均失败，无法点击元素: //*[@id="menuItem42"]
+[2025-09-15 17:14:55] ❌ 上传过程出错: 无法点击第一个上传按钮
+[2025-09-15 17:14:55] 
+============================================================
+[2025-09-15 17:14:55] 📌 开始处理执照组: 海扩
+[2025-09-15 17:14:55] 📁 该组包含 1 个文件
+[2025-09-15 17:14:55] ============================================================
+[2025-09-15 17:14:55] 
+📄 处理文件 1/1: 海扩.txt（计划上传8个）
+[2025-09-15 17:14:55] 从文件 海扩.txt 读取到 997 个SKU
+[2025-09-15 17:14:55] 🔍 待上传SKU列表: ['1741091754,133', '1755005613,421', '1759591575,81', '1759598799,44', '1776296824,175', '1781543719,88', '1785130174,374', '1788521098,138']
+[2025-09-15 17:14:57] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 1)
+[2025-09-15 17:15:00] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 2)
+[2025-09-15 17:15:03] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 3)
+[2025-09-15 17:15:03] 所有尝试均失败，无法点击元素: //*[@id="menuItem42"]
+[2025-09-15 17:15:03] ❌ 上传过程出错: 无法点击第一个上传按钮
+[2025-09-15 17:15:03] 
+============================================================
+[2025-09-15 17:15:03] 📌 开始处理执照组: 颂缘
+[2025-09-15 17:15:03] 📁 该组包含 1 个文件
+[2025-09-15 17:15:03] ============================================================
+[2025-09-15 17:15:03] 
+📄 处理文件 1/1: 颂缘.txt（计划上传8个）
+[2025-09-15 17:15:03] 从文件 颂缘.txt 读取到 1258 个SKU
+[2025-09-15 17:15:03] 🔍 待上传SKU列表: ['2371858990,65', '2371859017,76', '2371859112,67', '2371859113,67', '2371859173,67', '2371859253,80', '2371859257,67', '2371861152,67']
+[2025-09-15 17:15:05] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 1)
+[2025-09-15 17:15:08] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 2)
+[2025-09-15 17:15:11] 点击元素 //*[@id="menuItem42"] 失败: Page.wait_for_selector: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator("//*[@id=\"menuItem42\"]") to be visible
+ (尝试 3)
+[2025-09-15 17:15:11] 所有尝试均失败，无法点击元素: //*[@id="menuItem42"]
+[2025-09-15 17:15:11] ❌ 上传过程出错: 无法点击第一个上传按钮
+[2025-09-15 17:15:11] --------------------------------------------------------------------------------
+[2025-09-15 17:15:11] 批量上传任务完成，本批次共上传 0 个商品
+[2025-09-15 17:15:11] ================================================================================
+[2025-09-15 17:15:11] 上传完成，刷新页面...
+[2025-09-15 17:15:11] 🔄 准备刷新网页，确保页面状态正常...
+[2025-09-15 17:15:15] ✅ 网页刷新成功
+[2025-09-15 17:15:15] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:15:15] 上传任务已完成
+[2025-09-15 17:36:07] 库存文件夹不存在或未设置: 
+[2025-09-15 17:57:28] 正在初始化Playwright上传器...
+[2025-09-15 17:57:28] 使用提供的分组信息，共5个分组
+[2025-09-15 17:57:28] 正在从浏览器池管理器获取共享浏览器实例...
+[2025-09-15 17:57:30] 正在获取或创建页面实例...
+[2025-09-15 17:57:31] 设置用户代理: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+[2025-09-15 17:57:31] 设置禁用自动化控制检测脚本...
+[2025-09-15 17:57:31] 应用保存的Cookie信息...
+[2025-09-15 17:57:33] 成功应用4个Cookie
+[2025-09-15 17:57:33] 检查登录状态...
+[2025-09-15 17:57:36] 当前页面URL: https://oz.wayrine.cn/Login/index.html
+[2025-09-15 17:57:36] 使用用户数据目录: C:\Users\Administrator\Desktop\测试文件\GlobalTempDir\session_20250915_175701_qb9ych\login_20250915_175704_sgoy
+[2025-09-15 17:57:36] 从ModuleManager获取的登录状态: False
+[2025-09-15 17:57:36] 正在使用以下选择器检测登录状态: ["//*[contains(text(),'欢迎回来') or @id='user_info']", "//*[contains(text(),'店铺管理')]", "//*[contains(text(),'订单管理')]", "//*[contains(text(),'账户余额')]", "//*[contains(@class, 'user-avatar')]", "//*[contains(@id, 'main-menu')]"]
+[2025-09-15 17:57:39] 未检测到登录标志元素: //*[contains(text(),'欢迎回来') or @id='user_info']
+[2025-09-15 17:57:41] 未检测到登录标志元素: //*[contains(text(),'店铺管理')]
+[2025-09-15 17:57:43] 未检测到登录标志元素: //*[contains(text(),'订单管理')]
+[2025-09-15 17:57:45] 未检测到登录标志元素: //*[contains(text(),'账户余额')]
+[2025-09-15 17:57:47] 未检测到登录标志元素: //*[contains(@class, 'user-avatar')]
+[2025-09-15 17:57:49] 未检测到登录标志元素: //*[contains(@id, 'main-menu')]
+[2025-09-15 17:57:49] 检测到包含认证信息的Cookie
+[2025-09-15 17:57:49] 正在访问后台地址: https://oz.wayrine.cn/Index/index.html
+[2025-09-15 17:57:54] 成功使用已登录的浏览器资源，无需重新登录
+[2025-09-15 17:57:54] 开始执行批量上传任务...
+[2025-09-15 17:57:54] ================================================================================
+[2025-09-15 17:57:54] 开始执行批量上传任务
+[2025-09-15 17:57:54] ================================================================================
+[2025-09-15 17:57:54] 检查登录状态...
+[2025-09-15 17:57:54] 应用外部传入的Cookie信息
+[2025-09-15 17:57:56] 应用外部Cookie后仍未登录
+[2025-09-15 17:57:56] 未登录，需要登录
+[2025-09-15 17:57:56] 自动检测登录页面失败: 'login_username'
+[2025-09-15 17:57:56] 进入手动登录模式，请在浏览器中完成登录...
+[2025-09-15 17:57:56] 登录过程中发生错误: 'manual_login_timeout'
+[2025-09-15 17:57:56] ❌ 登录失败，终止上传
+[2025-09-15 17:57:56] 上传完成，刷新页面...
+[2025-09-15 17:57:56] 🔄 准备刷新网页，确保页面状态正常...
+[2025-09-15 17:58:00] ✅ 网页刷新成功
+[2025-09-15 17:58:00] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:58:00] 上传任务已完成
+[2025-09-15 17:58:12] 正在初始化Playwright上传器...
+[2025-09-15 17:58:12] 使用提供的分组信息，共5个分组
+[2025-09-15 17:58:12] 正在从浏览器池管理器获取共享浏览器实例...
+[2025-09-15 17:58:12] 获取共享浏览器实例失败，尝试创建新实例...
+[2025-09-15 17:58:12] 创建浏览器实例失败，上传任务终止
+[2025-09-15 17:58:12] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:58:12] 上传任务已完成
+[2025-09-15 17:58:19] 正在初始化Playwright上传器...
+[2025-09-15 17:58:19] 使用提供的分组信息，共5个分组
+[2025-09-15 17:58:19] 正在从浏览器池管理器获取共享浏览器实例...
+[2025-09-15 17:58:19] 获取共享浏览器实例失败，尝试创建新实例...
+[2025-09-15 17:58:19] 创建浏览器实例失败，上传任务终止
+[2025-09-15 17:58:19] 使用了已存在的浏览器资源，上传完成后保留浏览器实例
+[2025-09-15 17:58:19] 上传任务已完成
+[2025-09-15 18:01:32] 正在停止上传任务...
+[2025-09-15 18:01:32] 正在释放浏览器资源到池中...
+[2025-09-15 18:01:33] 释放资源时出错: 'NoneType' object has no attribute 'browser'
+[2025-09-15 18:01:33] 上传任务已停止

@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+    <meta charset="utf-8">
+    <title>湾流网络</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/bootstrap1.min.css">
+    <link rel="stylesheet" href="/static/css/aall.min.css">
+    <script src="/static/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/jquery.min.js?v=2.1.4"></script>
+    <script src="/static/js/plugins/layer/layer.min.js"></script><link rel="stylesheet" href="https://oz.wayrine.cn/static/js/plugins/layer/skin/layer.css" id="layui_layer_skinlayercss" style="">
+    <script src="/static/js/common/ajax-object.js?v=7157"></script>
+    <script src="/static/js/common/Feng.js"></script>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2980b9;
+            --light-color: #f8f9fa;
+            --dark-color: #2c3e50;
+            --gray-color: #95a5a6;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            color: var(--dark-color);
+        }
+        
+        .login-container {
+            width: 100%;
+            max-width: 420px;
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            background-color: white;
+        }
+        
+        .card-header {
+            background: white;
+            color: var(--dark-color);
+            padding: 2rem 2rem 1rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        /* 长方形Logo样式 */
+        .logo {
+            width: 180px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        
+        .card-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        .card-subtitle {
+            color: var(--gray-color);
+            font-size: 0.95rem;
+        }
+        
+        .card-body {
+            padding: 2rem;
+        }
+        
+        .form-control {
+            height: 50px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            padding: 1rem 1rem 1rem 45px;
+            transition: all 0.3s;
+        }
+        
+        .form-control:not(:placeholder-shown),
+        .form-control:focus {
+            padding-top: 1.5rem;
+            padding-bottom: 0.5rem;
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.1);
+        }
+        
+        .input-icon {
+            position: absolute;
+            z-index: 4;
+            height: 50px;
+            width: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-color);
+        }
+        
+        .form-label {
+            position: absolute;
+            top: 12px;
+            left: 45px;
+            color: var(--gray-color);
+            transition: all 0.2s;
+            pointer-events: none;
+            font-size: 0.9rem;
+        }
+        
+        .form-control:focus + .form-label,
+        .form-control:not(:placeholder-shown) + .form-label {
+            top: 6px;
+            left: 45px;
+            font-size: 0.75rem;
+            color: var(--primary-color);
+        }
+        
+        .btn-login {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border: none;
+            height: 50px;
+            border-radius: 8px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+        
+        .btn-login:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(52, 152, 219, 0.3);
+        }
+        
+        .captcha-img {
+            height: 50px;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 1px solid #e0e0e0;
+            object-fit: cover;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .footer-links a {
+            color: var(--gray-color);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-color);
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--gray-color);
+            font-size: 0.85rem;
+        }
+        
+        .form-group {
+            position: relative;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="card">
+            <div class="card-header">
+                <!-- 长方形Logo - 请替换为实际Logo图片 -->
+                <div class="logo">
+                    <img src="/static/images/logo.png" alt="湾流网络">
+                </div>
+                <h3 class="card-title">湾流网络</h3>
+               
+            </div>
+            <div class="card-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <div class="input-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <input type="text" class="form-control" id="username" placeholder=" " required="">
+                        <label for="username" class="form-label">用户名</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="input-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <input type="password" class="form-control" id="password" placeholder=" " required="">
+                        <label for="password" class="form-label">密码</label>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-md-7">
+                            <div class="form-group">
+                                <div class="input-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <input type="text" class="form-control" id="verify" placeholder=" " required="">
+                                <label for="verify" class="form-label">验证码</label>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="https://oz.wayrine.cn/Login/verify.html" id="img" class="captcha-img w-100" onclick="this.src=this.src+'?c='+Math.random();">
+                            
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="btn btn-primary btn-login w-100 mb-3" onclick="logina()" id="login">
+                        <i class="fas fa-sign-in-alt me-2"></i>登 录
+                    </button>
+                    
+                    <div class="footer-links">
+                        <a href="/Login/Reg"><i class="fas fa-user-plus me-1"></i>注册账号</a>
+                        <a href="#"><i class="fas fa-question-circle me-1"></i>忘记密码?</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2022 湾流网络 | 版本 2.1.0
+        </div>
+    </div>
+
+    
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        document.onkeydown = function(e) { 
+            var ev = document.all ? window.event : e;
+            if(ev.keyCode == 13) {
+                logina();
+            }
+        };
+    });
+
+    function logina(){
+        var username = $("#username").val();
+        var password = $("#password").val();
+        var verify = $("#verify").val();
+        
+        if(!username || !password){
+            Feng.info("请输入用户名和密码！");
+            return false;
+        }
+        
+        if(!verify){
+            Feng.info("请输入验证码！");
+            return false;
+        }
+        
+        var ajax = new $ax("https://oz.wayrine.cn/Login/index.html", function (data) {
+            if (1 === data.code) {
+                Feng.success(data.msg);
+                sessionStorage.removeItem("opfenxi")
+                $("#login").html('<i class="fas fa-spinner fa-spin me-2"></i>登录中...');
+                window.location.href = data.url;
+            } else {
+                $("#img").attr('src', "https://oz.wayrine.cn/Login/verify.html?=" + Math.random());
+                Feng.error(data.msg);
+            }
+        });
+        ajax.set('username', username);
+        ajax.set('password', password);
+        ajax.set('verify', verify);
+        ajax.start();
+    }
+    </script>
+
+</body></html>
